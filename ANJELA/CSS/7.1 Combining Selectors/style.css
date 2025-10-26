@@ -1,0 +1,30 @@
+/**write a code here**/
+body{
+    background-color: aquamarine;
+}
+
+/*Group selector - it is a selector in which comma is used*/
+h1,h2{
+    color: blueviolet;
+}
+
+/*child selector - it is a selector in which right angle bracket is used*/
+.box>p{
+    color: firebrick;
+}
+
+/*Descendant selector - it is a selector in which space is introduce between the two element*/
+.box li{
+    color: blue;
+}
+
+/**chain selector - parent.#id.class**/
+li#malik.done{
+    color: seagreen;
+    font-weight: bolder;
+}
+
+/**combining combiners**/
+ul p.done{
+    font-size: 0.2rem;
+}

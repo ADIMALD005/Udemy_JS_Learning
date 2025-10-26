@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: aliceblue;
+    font-family: 'sono',sans-serif;
+}
+.content{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    gap: 2.5rem;
+}
+.one{
+    background-color: rgb(149, 179, 206);
+    max-width: 400px;
+    flex:1;
+    padding: 40px;
+    border-radius: 30px;
+}
+.div{
+    font-size: 20px;
+    font-weight: bold;
+}
+ul{
+    list-style-type:none;
+}
+li{
+    margin-bottom: 10px;
+}
+.amount{
+    font-weight: bolder;
+    font-size: 40px;
+    font-family: 'sono',sans-serif;
+}
+div,ul{
+    text-align: center;
+    margin-bottom: 20px;
+}
+button{
+    border: none;
+    background-color: orangered;
+    padding: 10px;
+    color: whitesmoke;
+    border-radius: 10px;
+}
